@@ -86,7 +86,7 @@ The extension remembers your current position in the size cycle for each window,
 
 ## Compatibility
 
-- GNOME Shell 45, 46, 47, 48, 49
+- GNOME Shell 45, 46, 47, 48, 49, 50, 51
 - Ubuntu 24.04+
 - Fedora 39+
 - Any distribution with GNOME 45+
